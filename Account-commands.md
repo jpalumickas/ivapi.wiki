@@ -1,6 +1,4 @@
-# Account commands
-
-## Get information about account.
+# Get information about account.
 
 Request
 ```rb
