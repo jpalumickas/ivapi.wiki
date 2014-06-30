@@ -57,7 +57,7 @@ Ivapi.account.information
 ### Usage example
 
 ```rb
-Ivapi.client.account.information.name
+Ivapi.account.information.name
 # => Name Surname
 ```
 
@@ -104,7 +104,7 @@ Ivapi.account.orders
 ### Usage example
 
 ```rb
-order = Ivapi.client.account.orders.first
+order = Ivapi.account.orders.first
 order.cost
 # => 11.11
 ```
