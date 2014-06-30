@@ -5,7 +5,7 @@
 
 ### Request
 ```rb
-Ivapi.client.account.information
+Ivapi.account.information
 ```
 ### Response returns the Hash of account information.
 
@@ -65,7 +65,7 @@ Ivapi.client.account.information.name
 
 ### Request
 ```rb
-Ivapi.client.account.orders
+Ivapi.account.orders
 ```
 ### Response returns the Hash of account orders.
 
