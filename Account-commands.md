@@ -1,10 +1,14 @@
-# Get information about account.
+# Account commands
+> Note! You can get information without response prefixes like `ac_`
 
-Request
+## Get information about account.
+
+### Request
 ```rb
-client.account_info
+Ivapi.client.account.information
 ```
-Response returns the Hash of account information.
+### Response returns the Hash of account information.
+
 ```json
 {
   "ac_id":"1",
@@ -48,5 +52,59 @@ Response returns the Hash of account information.
     }
   ]
 }
+```
 
+### Usage example
+
+```rb
+Ivapi.client.account.information.name
+# => Name Surname
+```
+
+## Get account orders
+
+### Request
+```rb
+Ivapi.client.account.orders
+```
+### Response returns the Hash of account orders.
+
+```json
+[
+  {
+    "or_id": "1",
+    "or_created": "2011-11-11 11:11:11",
+    "or_paid": null,
+    "or_series": null,
+    "or_number": null,
+    "or_cost": "11.11",
+    "or_url": "https://saskaitos.iv.lt/"
+  },
+  {
+    "or_id": "2",
+    "or_created": "2012-12-12 12:12:12",
+    "or_paid": "2012-12-12 13:12:12",
+    "or_series": "IV",
+    "or_number": "121212",
+    "or_cost": "12.12",
+    "or_url": "https://saskaitos.iv.lt/"
+  },
+  {
+    "or_id": "3",
+    "or_created": "2013-12-13 13:13:13",
+    "or_paid": "2013-12-13 14:13:13",
+    "or_series": "IV",
+    "or_number": "131313",
+    "or_cost": "13.13",
+    "or_url": "https://saskaitos.iv.lt/"
+  }
+]
+```
+
+### Usage example
+
+```rb
+order = Ivapi.client.account.orders.first
+order.cost
+# => 11.11
 ```
